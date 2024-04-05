@@ -1,1 +1,3 @@
-Welcome to the ti-2024-1-grupo-sete wiki!
+Bem-vindo ao repositório do projeto DriveZoom
+
+Na wiki será documentada toda a parte de documentação da gerência
