@@ -1,6 +1,12 @@
 Bem-vindo ao repositório do projeto DriveZoom
 
-Na wiki, será documentada toda a parte de documentação da gerência, feita pelos alunos
+# Equipe de Gerência
 * Emanuelle Gomes
 * Hernani Pereira
 * Jean Felipe
+
+# Equipe de desenvolvimento
+* Leonardo Takahata
+* Rafael Cruz
+* Maria Vitória da Silva
+* Emanuel Marcilio
